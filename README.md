@@ -1,12 +1,18 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# BookShelf Application
 
-Currently, two official plugins are available:
+BookShelf is a React-based web application that allows users to search for books, view book details, and explore more information about their favorite books. It uses the Google Books API to fetch book data dynamically.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- **Search Books**: Search for books by title, author, or keyword.
+- **Book List**: Display a list of books with thumbnails, titles, and authors.
+- **Book Details**: View detailed information about a selected book, including its description and authors.
+- **Responsive Design**: Built with Bootstrap for a responsive and user-friendly interface.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- **React**: Frontend framework for building the user interface.
+- **Bootstrap**: For styling and responsive design.
+- **Google Books API**: To fetch book data dynamically.
+- **Vite**: Development environment for fast builds and hot module replacement.
